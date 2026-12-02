@@ -84,16 +84,7 @@ export function AppHeader() {
   return (
     <View style={styles.header}>
       <View style={styles.headerInner}>
-        <View style={styles.headerSide}>
-          <Pressable
-            accessibilityRole="button"
-            accessibilityLabel="Open account"
-            onPress={() => router.navigate('/account')}
-            style={({ pressed }) => [styles.headerIcon, pressed && styles.pressedControl]}
-          >
-            <SymbolView name={{ ios: 'person.crop.circle', android: 'account_circle', web: 'account_circle' }} tintColor={C.ink} size={23} />
-          </Pressable>
-        </View>
+        <View style={styles.headerSide} />
 
         <Image
           source={require('../../../assets/images/giriraja-logo.png')}

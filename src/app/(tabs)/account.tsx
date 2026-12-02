@@ -23,7 +23,6 @@ export default function AccountScreen() {
       <Pressable onPress={() => Linking.openURL(`tel:${storeContact.phone}`)} style={({ pressed }) => [styles.menuRow, pressed && styles.menuRowPressed]}><View style={styles.menuIcon}><SymbolView name={{ ios: 'phone.fill', android: 'call', web: 'call' }} tintColor={C.teal} size={19} /></View><View style={styles.menuCopy}><Text style={styles.menuTitle}>Call showroom</Text><Text style={styles.menuSub}>{storeContact.displayPhone}</Text></View><Text style={styles.chevron}>↗</Text></Pressable>
     </View>
     <View style={styles.note}><Text style={styles.noteTitle}>The House of Blank Keys</Text><Text style={styles.noteBody}>15+ Authorised brand distributors · Bengaluru based · Serving locksmiths for 9+ years</Text></View>
-    <Text style={styles.version}>Giriraja · Key Mitra · Bengaluru</Text>
   </ScrollView></SafeAreaView>;
 }
 
@@ -97,5 +96,4 @@ const styles = StyleSheet.create({
   },
   noteTitle: { color: '#285540', fontSize: 13, fontWeight: '800', fontFamily: 'Manrope' },
   noteBody: { color: '#436E56', fontSize: 12, lineHeight: 18, marginTop: 5, fontFamily: 'Manrope' },
-  version: { color: C.muted, fontSize: 11, margin: 20, marginTop: 25, fontFamily: 'Manrope' },
 });
