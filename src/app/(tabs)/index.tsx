@@ -214,15 +214,23 @@ export default function HomeScreen() {
             onAction={browseAllCategories}
           />
           {products.length ? (
-            <ScrollView
-              horizontal
-              showsHorizontalScrollIndicator={false}
-              contentContainerStyle={styles.productRail}
-            >
-              {products.slice(0, 6).map((product) => (
-                <ProductCard key={product.id} product={product} />
+            <View style={styles.rowList}>
+              {products.slice(0, 4).map((product) => (
+                <Pressable
+                  key={product.id}
+                  onPress={() => router.push({ pathname: '/product/[id]', params: { id: product.id } })}
+                  style={({ pressed }) => [styles.productRow, pressed && styles.pressedCard]}
+                  accessibilityRole="button"
+                  accessibilityLabel={`View ${product.name}`}
+                >
+                  <Image source={product.image} accessibilityLabel={product.name} style={styles.rowImage} contentFit="cover" />
+                  <View style={styles.rowText}>
+                    <Text style={styles.rowName} numberOfLines={2}>{product.name}</Text>
+                    <Text style={styles.rowAccent}>{product.tag ?? product.priceLabel}</Text>
+                  </View>
+                </Pressable>
               ))}
-            </ScrollView>
+            </View>
           ) : (
             <EmptyState
               icon="⌕"
@@ -281,7 +289,7 @@ export default function HomeScreen() {
 
         {/* Footer */}
         <View style={styles.footerWrap}>
-          <Text style={styles.footerBrand}>Giriraja · Key Mitra</Text>
+          <Text style={styles.footerBrand}>Keymachinesales</Text>
           <Text style={styles.footerText}>
             Wholesale & Retail Blank Keys, Flip Remotes, Chips & Machines
           </Text>
@@ -443,12 +451,15 @@ const styles = StyleSheet.create({
     paddingHorizontal: 14,
     paddingVertical: 9,
     borderRadius: 12,
+    alignItems: 'center',
+    justifyContent: 'center',
   },
   waCtaBtnText: {
     color: C.white,
     fontSize: 12,
     fontWeight: '900',
     fontFamily: 'Manrope',
+    includeFontPadding: false,
   },
   trustStrip: {
     marginTop: 12,
@@ -519,6 +530,21 @@ const styles = StyleSheet.create({
   },
   promoImage: { width: '90%', height: '90%' },
   productRail: { paddingRight: 16 },
+  rowList: { gap: 10 },
+  productRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 10,
+    backgroundColor: C.white,
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: C.line,
+    padding: 8,
+  },
+  rowImage: { width: 48, height: 48, borderRadius: 8, backgroundColor: C.white },
+  rowText: { flex: 1 },
+  rowName: { color: C.ink, fontSize: 12, fontWeight: '600', lineHeight: 16, fontFamily: 'Manrope' },
+  rowAccent: { color: C.flame, fontSize: 12, fontWeight: '800', marginTop: 2, fontFamily: 'Manrope' },
   brandsSection: {
     marginTop: 26,
     paddingHorizontal: 18,

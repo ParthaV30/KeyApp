@@ -84,14 +84,14 @@ export function AppHeader() {
   return (
     <View style={styles.header}>
       <View style={styles.headerInner}>
-        <View style={styles.headerSide} />
-
-        <Image
-          source={require('../../../assets/images/giriraja-logo.png')}
-          style={styles.logo}
-          contentFit="contain"
-          accessibilityLabel="Giriraja"
-        />
+        <View style={styles.headerSide}>
+          <Image
+            source={require('../../../assets/images/keymachinesales-logo.png')}
+            style={styles.logo}
+            contentFit="contain"
+            accessibilityLabel="Keymachinesales"
+          />
+        </View>
 
         <View style={[styles.headerSide, styles.headerRight]}>
           <Pressable
@@ -352,6 +352,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   headerSide: { flex: 1, flexDirection: 'row', alignItems: 'center' },
+  logo: { width: 208, maxWidth: '100%', height: 34, marginLeft: 6 },
   headerIcon: {
     width: 44,
     height: 44,
@@ -361,7 +362,6 @@ const styles = StyleSheet.create({
     position: 'relative',
   },
   headerRight: { justifyContent: 'flex-end', gap: 2 },
-  logo: { width: 140, height: 44 },
   cartBadge: {
     position: 'absolute',
     top: 4,
