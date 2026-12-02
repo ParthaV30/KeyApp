@@ -19,7 +19,10 @@
         "foregroundImage": "./assets/images/keymitra-icon.png"
       },
       "predictiveBackGestureEnabled": false,
-      "allowBackup": false
+      "allowBackup": false,
+      "runtimeVersion": {
+        "policy": "appVersion"
+      }
     },
     "web": {
       "output": "server",
@@ -60,6 +63,9 @@
       "eas": {
         "projectId": "7d431604-1ac3-4390-852d-b1312e932872"
       }
+    },
+    "updates": {
+      "url": "https://u.expo.dev/7d431604-1ac3-4390-852d-b1312e932872"
     }
   }
 }
