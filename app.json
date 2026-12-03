@@ -4,19 +4,20 @@
     "slug": "key-mitra-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/keymitra-icon.png",
+    "icon": "./assets/images/icon.png",
     "scheme": "keymitra",
     "userInterfaceStyle": "light",
     "ios": {
       "bundleIdentifier": "com.suriyakeys.keymitra",
       "supportsTablet": true,
-      "icon": "./assets/images/keymitra-icon.png"
+      "icon": "./assets/images/icon.png"
     },
     "android": {
       "package": "com.suriyakeys.main",
       "adaptiveIcon": {
-        "backgroundColor": "#1D4656",
-        "foregroundImage": "./assets/images/keymitra-icon.png"
+        "backgroundColor": "#183B4B",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
       "allowBackup": false,
@@ -33,9 +34,9 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#1D4656",
-          "image": "./assets/images/keymitra-icon.png",
-          "imageWidth": 180
+          "backgroundColor": "#183B4B",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 160
         }
       ],
       [
@@ -48,6 +49,17 @@
       "expo-image",
       "expo-secure-store",
       "expo-status-bar",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "buildArchs": ["arm64-v8a", "armeabi-v7a"],
+            "enableMinifyInReleaseBuilds": true,
+            "enableShrinkResourcesInReleaseBuilds": true,
+            "useLegacyPackaging": true
+          }
+        }
+      ],
       "expo-web-browser"
     ],
     "experiments": {
