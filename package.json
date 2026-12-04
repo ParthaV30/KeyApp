@@ -60,8 +60,7 @@
     "db:seed-admin": "psql postgresql://postgres:postgres@127.0.0.1:54322/postgres -f supabase/seed.local.sql",
     "landing:preview": "python3 -m http.server 4173 --directory keymachine-landing",
     "landing:check": "node scripts/verify-landing.mjs",
-    "release:apk": "bash scripts/build-and-publish.sh",
-    "landing:deploy": "firebase deploy --only hosting"
+    "release:apk": "bash scripts/build-and-publish.sh"
   },
   "private": true
 }

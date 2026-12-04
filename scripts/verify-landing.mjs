@@ -3,26 +3,17 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const landingDir = path.join(root, 'keymachine-landing');
+const landingDir = path.join(root, 'landing');
 const errors = [];
 
 function assert(condition, message) {
   if (!condition) errors.push(message);
 }
 
-// 1. Validate firebase.json
-const firebasePath = path.join(root, 'firebase.json');
-assert(fs.existsSync(firebasePath), 'Missing firebase.json');
-if (fs.existsSync(firebasePath)) {
-  const fb = JSON.parse(fs.readFileSync(firebasePath, 'utf8'));
-  assert(fb.hosting && fb.hosting.public === 'keymachine-landing', 'firebase.json hosting.public must be "keymachine-landing"');
-  assert(fb.hosting.cleanUrls === true, 'firebase.json hosting.cleanUrls should be true');
-  assert(Array.isArray(fb.hosting.headers) && fb.hosting.headers.length >= 4, 'firebase.json should define caching and security headers');
-}
 
 // 2. Validate required files
 for (const rel of ['index.html', '404.html', 'styles.css', 'app.js', 'site.webmanifest', 'robots.txt', 'sitemap.xml']) {
-  assert(fs.existsSync(path.join(landingDir, rel)), `Missing keymachine-landing/${rel}`);
+  assert(fs.existsSync(path.join(landingDir, rel)), `Missing landing/${rel}`);
 }
 
 // 3. Validate HTML assets, CSP compliance, sections, and image attributes
@@ -105,4 +96,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log('Landing verification passed: firebase.json, HTML, CSP hygiene, assets, and SEO files verified.');
+console.log('Landing verification passed: HTML, CSP hygiene, assets, and SEO files verified.');
