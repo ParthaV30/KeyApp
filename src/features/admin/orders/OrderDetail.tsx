@@ -76,7 +76,7 @@ export function OrderDetail({ order, busy, onBack, onChangeStatus }: Props) {
           <Text style={st.body}>{order.shipping_phone}</Text>
           <View style={st.contactRow}>
             <Button variant="secondary" label="Call" onPress={() => void Linking.openURL(`tel:${order.shipping_phone.replace(/[^\d+]/g, '')}`)} />
-            <Button variant="secondary" label="WhatsApp" onPress={() => void Linking.openURL(`https://wa.me/${whatsappNumber(order.shipping_phone)}?text=${encodeURIComponent(`Hello ${order.shipping_name}, about your Key Mitra order #${order.order_number}:`)}`)} />
+            <Button variant="secondary" label="WhatsApp" onPress={() => void Linking.openURL(`https://wa.me/${whatsappNumber(order.shipping_phone)}?text=${encodeURIComponent(`Hello ${order.shipping_name}, about your Keymachinesales order #${order.order_number}:`)}`)} />
           </View>
           <Text style={st.label}>Deliver to</Text>
           <Text style={st.body}>{address}</Text>

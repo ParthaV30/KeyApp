@@ -17,7 +17,7 @@ export function AdminTopBar({ section, onViewShop }: { section?: string; onViewS
   return (
     <View style={st.topBar}>
       <View style={st.topInner}>
-        <Image source={require('../../../assets/images/giriraja-logo.png')} style={st.logo} contentFit="contain" accessibilityLabel="Giriraja" />
+        <Image source={require('../../../assets/images/keymachinesales-logo.png')} style={st.logo} contentFit="contain" accessibilityLabel="Keymachinesales" />
         <View style={st.divider} />
         <View style={st.flex}>
           <Text style={st.eyebrow}>Business</Text>
@@ -144,7 +144,7 @@ const st = StyleSheet.create({
   flex: { flex: 1 },
   topBar: { backgroundColor: A.panel, borderBottomWidth: 1, borderBottomColor: A.line },
   topInner: { width: '100%', maxWidth: 1360, alignSelf: 'center', minHeight: 64, paddingHorizontal: 20, flexDirection: 'row', alignItems: 'center', gap: 14 },
-  logo: { width: 104, height: 32 },
+  logo: { width: 156, height: 32 },
   divider: { width: 1, height: 28, backgroundColor: A.line },
   eyebrow: { color: A.muted, fontSize: 11, fontWeight: '700', letterSpacing: 0.6, textTransform: 'uppercase', fontFamily: A.font },
   section: { color: A.ink, fontSize: 17, fontWeight: '800', marginTop: 1, fontFamily: A.font },

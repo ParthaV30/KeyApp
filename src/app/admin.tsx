@@ -339,7 +339,7 @@ export default function AdminScreen() {
 
   if (loading) return <AdminShell><Text style={styles.body}>Loading your account…</Text></AdminShell>;
   if (!backendConfigured) return <AdminShell><Gate title="Connect the backend" body="Set EXPO_PUBLIC_SUPABASE_URL and EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY in .env, then apply the migrations to enable the admin dashboard." action="Back to shop" onPress={() => router.replace('/(tabs)')} /></AdminShell>;
-  if (!session) return <AdminShell><Gate title="Admin sign in" body="Sign in with an account that has the admin role to manage Key Mitra." action="Sign in" onPress={() => router.push('/auth')} /></AdminShell>;
+  if (!session) return <AdminShell><Gate title="Admin sign in" body="Sign in with an account that has the admin role to manage Keymachinesales." action="Sign in" onPress={() => router.push('/auth')} /></AdminShell>;
   if (role === 'unknown') return <AdminShell><Gate title={authError ? 'Could not verify access' : 'Checking admin access'} body={authError ?? 'Confirming your account permissions…'} action="Retry access check" onPress={() => void refreshRole()} /></AdminShell>;
   if (role !== 'admin' && role !== 'staff') return <AdminShell><Gate title="Business access required" body="This account does not have business permissions. Ask an administrator to grant a staff role." action="Go to account" onPress={() => router.replace('/account')} /></AdminShell>;
 

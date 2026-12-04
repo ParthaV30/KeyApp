@@ -352,7 +352,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   headerSide: { flex: 1, flexDirection: 'row', alignItems: 'center' },
-  logo: { width: 208, maxWidth: '100%', height: 34, marginLeft: 6 },
+  logo: { width: 196, maxWidth: '100%', height: 40, marginLeft: 4 },
   headerIcon: {
     width: 44,
     height: 44,

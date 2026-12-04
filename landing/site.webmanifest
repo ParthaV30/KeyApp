@@ -1,0 +1,21 @@
+{
+  "name": "Keymachinesales",
+  "short_name": "Keymachinesales",
+  "description": "5,000+ blank keys, smart remotes, transponder chips, cutters, and programming tools from 15+ authorised brands.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F6F4EF",
+  "theme_color": "#183B4B",
+  "icons": [
+    {
+      "src": "/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

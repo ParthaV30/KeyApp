@@ -1,0 +1,59 @@
+{
+  "brand": "keymachinesales",
+  "tagline": "Modern car keys for car owners",
+  "brief": "Replacement and smart car keys for car owners via the keymachinesales mobile app and storefront — replacing dated serrated-key and gear clipart with a modern, mobile-first mark.",
+  "adjectives": [
+    "modern",
+    "precise",
+    "reassuring",
+    "automotive",
+    "effortless"
+  ],
+  "criteria": "Success: works unmistakably as a mobile app icon and 16 px favicon, stands apart from traditional saw-tooth key/gear logos, survives monochrome and dark backgrounds, and locks up cleanly across web and packaging.",
+  "mockups": [
+    "app-icon",
+    "website",
+    "social",
+    "favicon-tab",
+    "box",
+    "business-card"
+  ],
+  "nav": [
+    "Keys & Fobs",
+    "Compatibility",
+    "Download App"
+  ],
+  "brand_color": "#183B4B",
+  "tile_color": "#183B4B",
+  "greyscale": false,
+  "final": true,
+  "deck_title": "final brand identity",
+  "designer": "Logo Design Kit",
+  "concepts": [
+    {
+      "name": "Chamfer Fob K",
+      "symbol": "../source/keymachinesales-symbol-color.svg",
+      "lockup": "../source/keymachinesales-horizontal-color.svg",
+      "stacked": "../source/keymachinesales-stacked-color.svg",
+      "avatar": "../source/keymachinesales-symbol-small.svg",
+      "symbol_on_tile": "../source/keymachinesales-symbol-white.svg",
+      "symbol_on_dark": "../source/keymachinesales-symbol-white.svg",
+      "lockup_on_dark": "../source/keymachinesales-horizontal-on-dark.svg",
+      "stacked_on_dark": "../source/keymachinesales-stacked-on-dark.svg",
+      "idea": "A precision-chamfered smart-fob silhouette with a negative-space K whose upper arm runs parallel to the fob's 45-degree bevel.",
+      "rationale": [
+        "Built natively for mobile app icons (1:1 squircle footprint with 48-unit top-right automotive chamfer)",
+        "45-degree precision K in negative space replaces traditional key-and-gear clipart while staying crisp down to 16 px",
+        "Outlined Manrope wordmark creates clear hierarchy ('key' in Petrol Teal, 'machinesales' in Signal Copper) with zero font dependencies",
+        "Dedicated irradiation-thinned white artwork and small-size favicon cut keep light-on-dark and 16 px weights balanced"
+      ]
+    }
+  ],
+  "recommendation": "Handover notes: Master vector files use outlined paths and real even-odd cutouts (no live <text>, no rasters, no filters). Before commercial launch, run a trademark clearance search and proof Pantone swatches against physical print stock.",
+  "next_steps": [
+    "App icon (1024 px) and Android adaptive foreground/monochrome assets are ready in digital/ for Expo app.json integration.",
+    "Web favicons (ICO + SVG + PNGs + manifest) are ready in digital/ for keymachine-landing/.",
+    "Conduct a formal trademark / reverse-image search in target markets prior to launch.",
+    "Verify physical Pantone 547 C / 7578 C swatches on packaging or print cards before offset runs."
+  ]
+}

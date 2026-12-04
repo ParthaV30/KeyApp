@@ -25,7 +25,7 @@ export class AppErrorBoundary extends React.Component<React.PropsWithChildren, S
   render() {
     if (this.state.hasError) {
       return <View style={styles.screen} accessibilityRole="alert">
-        <Text style={styles.eyebrow}>GIRIRAJA · KEY MACHINESALES</Text>
+        <Text style={styles.eyebrow}>KEYMACHINESALES</Text>
         <Text style={styles.title}>We hit a snag</Text>
         <Text style={styles.copy}>That screen could not be displayed. Your account and saved orders are still protected.</Text>
         <Pressable accessibilityRole="button" onPress={this.returnHome} style={styles.button}>

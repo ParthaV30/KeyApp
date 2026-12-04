@@ -57,15 +57,15 @@ export default function AuthScreen() {
 
   return <SafeAreaView style={styles.safe}><KeyboardAvoidingView style={styles.flex} behavior={Platform.OS === 'ios' ? 'padding' : undefined}><ScrollView ref={scrollRef} contentContainerStyle={[styles.content, Platform.OS === 'android' && { paddingBottom: 36 + keyboardHeight }]} keyboardShouldPersistTaps="handled">
     <Pressable onPress={() => safeBack('/(tabs)')} style={styles.back}><Text style={styles.backText}>←  Back to shop</Text></Pressable>
-    <View style={styles.brand}><Image source={require('../../assets/images/giriraja-logo.png')} style={styles.logo} contentFit="contain" accessibilityLabel="Giriraja" /><Text style={styles.brandSub}>Key Mitra · Bengaluru</Text></View>
-    <Text style={styles.kicker}>{creating ? 'JOIN KEY MITRA' : 'WELCOME BACK'}</Text><Text style={styles.title}>{creating ? 'Create your account' : 'Sign in'}</Text><Text style={styles.caption}>{creating ? 'Save your details and keep track of your orders.' : 'Sign in to view your orders and saved products.'}</Text>
+    <View style={styles.brand}><Image source={require('../../assets/images/keymachinesales-logo.png')} style={styles.logo} contentFit="contain" accessibilityLabel="Keymachinesales" /><Text style={styles.brandSub}>Bengaluru</Text></View>
+    <Text style={styles.kicker}>{creating ? 'JOIN KEYMACHINESALES' : 'WELCOME BACK'}</Text><Text style={styles.title}>{creating ? 'Create your account' : 'Sign in'}</Text><Text style={styles.caption}>{creating ? 'Save your details and keep track of your orders.' : 'Sign in to view your orders and saved products.'}</Text>
     {!backendConfigured && <View style={styles.warning}><Text style={styles.warningText}>The backend is not connected yet. Add your Supabase project URL and publishable key to the local .env file, then restart the app.</Text></View>}
     {creating && <><Field label="Full name" value={name} onChangeText={setName} autoCapitalize="words" autoComplete="name" /><Field label="Phone" value={phone} onChangeText={setPhone} keyboardType="phone-pad" autoComplete="tel" onFocus={revealLowerFields} /></>}
     <Field label="Email" value={email} onChangeText={setEmail} autoCapitalize="none" keyboardType="email-address" autoComplete="email" onFocus={revealLowerFields} />
     <PasswordField value={password} onChangeText={setPassword} creating={creating} onFocus={revealLowerFields} onSubmitEditing={() => void submit()} />
     {notice ? <Text accessibilityRole="alert" style={[styles.notice, notice.tone === 'error' ? styles.noticeError : styles.noticeSuccess]}>{notice.text}</Text> : null}
     <Pressable disabled={!backendConfigured || busy} onPress={() => void submit()} style={[styles.submit, (!backendConfigured || busy) && styles.disabled]}><Text style={styles.submitText}>{busy ? 'Please wait…' : creating ? 'Create account' : 'Sign in'}</Text></Pressable>
-    <Pressable onPress={switchMode} style={styles.switch}><Text style={styles.switchText}>{creating ? 'Already have an account? Sign in' : 'New to Key Mitra? Create an account'}</Text></Pressable>
+    <Pressable onPress={switchMode} style={styles.switch}><Text style={styles.switchText}>{creating ? 'Already have an account? Sign in' : 'New to Keymachinesales? Create an account'}</Text></Pressable>
   </ScrollView></KeyboardAvoidingView></SafeAreaView>;
 }
 
@@ -101,7 +101,7 @@ function PasswordField({ creating, ...props }: { creating: boolean } & React.Com
 const styles = StyleSheet.create({
   safe: { flex: 1, backgroundColor: C.paper }, flex: { flex: 1 }, content: { paddingHorizontal: 22, paddingBottom: 36 },
   back: { minHeight: 48, justifyContent: 'center' }, backText: { color: C.soft, fontSize: 13, fontWeight: '700', fontFamily: 'Manrope' },
-  brand: { alignItems: 'center', paddingVertical: 26 }, logo: { width: 180, height: 56 },
+  brand: { alignItems: 'center', paddingVertical: 26 }, logo: { width: 240, maxWidth: '100%', height: 50 },
   brandSub: { color: C.muted, fontSize: 12, marginTop: 6, letterSpacing: 0.4, fontFamily: 'Manrope' },
   kicker: { color: C.orange, fontWeight: '900', letterSpacing: 1.3, fontSize: 11, marginTop: 12, fontFamily: 'Manrope' }, title: { color: C.ink, fontSize: 30, fontWeight: '900', marginTop: 6, fontFamily: 'Manrope' },
   caption: { color: C.soft, fontSize: 14, lineHeight: 21, marginTop: 6, marginBottom: 18, fontFamily: 'Manrope' },

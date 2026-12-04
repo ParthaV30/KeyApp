@@ -53,3 +53,7 @@ example
 
 # local MCP config (holds the Supabase project id)
 .mcp.json
+
+# Firebase CLI local cache & active project mapping
+.firebase/
+.firebaserc
