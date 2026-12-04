@@ -54,3 +54,6 @@ example
 # local MCP config (holds the Supabase project id)
 .mcp.json
 
+
+# IDE
+.idea/
