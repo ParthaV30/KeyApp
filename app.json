@@ -42,7 +42,7 @@
       [
         "expo-image-picker",
         {
-          "photosPermission": "Allow Key Mitra administrators to add product photos.",
+          "photosPermission": "Allow Keymachinesales administrators to add product photos.",
           "microphonePermission": false
         }
       ],
